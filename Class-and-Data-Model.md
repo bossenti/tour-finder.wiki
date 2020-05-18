@@ -1,6 +1,10 @@
 # Class and Data Model
 This section covers all information about the backend's data class structure. Each class is explained in detail.
 <br>
+* [Entities](#entities)
+  - [1) Entity](#1--entity)
+  - [2) Activity](#2--activity)
+<br>
 
 ## Entities
 All entity files can be found under the directory `backend\src\entities`.
