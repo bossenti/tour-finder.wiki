@@ -1,3 +1,11 @@
 # Class and Data Model
+This section covers all information about the backend's data class structure. Each class is explained in detail.
+<br>
 
-![hirarchy](https://user-images.githubusercontent.com/50115603/82247467-b57f4a00-9946-11ea-8efe-2dc2e602aba4.png)
+## Entities
+All entity files can be found under the directory `backend\src\entities`.
+Each file contains the correspondingly named class, which represents also a table in the database, and a schema to parse a `JSON` accordingly in a class instance. Therefore, the variables are designed as well as database columns with the help of `sqlalchemy`. `Entity` serves as abstract mother class for all others and thus is not represented in the database. You can see the class hierarchy in the figure below:
+![](https://user-images.githubusercontent.com/50115603/82247467-b57f4a00-9946-11ea-8efe-2dc2e602aba4.png)
+<br>
+
+### 1) Entity
