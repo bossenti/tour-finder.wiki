@@ -1,8 +1,9 @@
 # Class and Data Model
 
-![Alt text](https://g.gravizo.com/source/custom_mark10?https%3A%2F%2Fraw.githubusercontent.com%2FTLmaK0%2Fgravizo%2Fmaster%2FREADME.md)
+![Alt text](https://g.gravizo.com/source/custom_mark?https://github.com/bossenti/OutdoorTripFinder/wiki/Class-and-Data-Mode)
 <details> 
 <summary></summary>
+custom_mark
   digraph G {
     entity -> activity;
     entity -> activity_type;
@@ -11,4 +12,5 @@
     entity -> location_activity;
     entity -> region;
   }
+custom_mark
 </details>
