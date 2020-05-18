@@ -9,3 +9,10 @@ Each file contains the correspondingly named class, which represents also a tabl
 <br>
 
 ### 1) Entity
+Abstract class as basis for all other entities-classes, contains also the database credentials and connection.
+<br>
+Variables:
+* `id` `[Integer]` `Primary Key`
+* `createad_at` `[Datetime]`: Timestamp the instance was created
+* `updated_at` `[Datetime]`: Timestamp the instance was lastly modified
+* `last_updated_by` `[String]`: User name which conducted the last change
