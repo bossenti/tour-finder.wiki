@@ -1,3 +1,3 @@
 # Class and Data Model
 
-![](img/hirarchy.png)
+![](img/hierarchy.png)
