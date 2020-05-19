@@ -2,9 +2,14 @@
 This section covers all information about the backend's data class structure. Each class is explained in detail.
 <br>
 * [Entities](#entities)
-  - [1) Entity](https://github.com/bossenti/OutdoorTripFinder/wiki/Class-and-Data-Model#entities)
+  - [1) Entity](#entities)
   - [2) Activity](#2-activity)
   - [3) Activity-Type](#3-activity-type)
+  - [4) Country](#4-country)
+  - [5) Location](#5-location)
+  - [6) Location-Activity](#6-location-activity)
+  - [7) Region](#7-region)
+
 <br>
 
 ## Entities
