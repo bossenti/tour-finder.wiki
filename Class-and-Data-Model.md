@@ -3,7 +3,7 @@ This section covers all information about the backend's data class structure. Ea
 <br>
 * [Entities](#entities)
   - [1) Entity](https://github.com/bossenti/OutdoorTripFinder/wiki/Class-and-Data-Model#entities)
-  - [2) Activity](https://github.com/bossenti/OutdoorTripFinder/wiki/Class-and-Data-Model#2-activity)
+  - [2) Activity](#2-activity)
   - [3) Activity-Type](#3-activity-type)
 <br>
 
