@@ -2,8 +2,9 @@
 This section covers all information about the backend's data class structure. Each class is explained in detail.
 <br>
 * [Entities](#entities)
-  - [1) Entity](#1--entity)
+  - [1) Entity](#1--Entity)
   - [2) Activity](#2--activity)
+  - [3) Activity-Type](#3--activity-type)
 <br>
 
 ## Entities
@@ -22,7 +23,7 @@ Variables:
 * `last_updated_by` `[String]` `NOT NULL`: User name which conducted the last change
 
 ### 2) Activity
-Represents a concrete outdoor activity and all corresponding information, e.g. `Elbsandsteingebirge.
+Represents a concrete outdoor activity and all corresponding information, e.g. `Elbsandsteingebirge`.
 <br>
 Variables:
 * `name` `[String]` `NOT NULL`: Short name of the activity, usually the headline
@@ -30,3 +31,38 @@ Variables:
 * `activity_type_id` `[Integer]` `FOREIGN KEY`, `NOT NULL`: Reference to activity type
 * `source` `[String]` `NOT NULL`: Source of the article, gen. zine and number
 * `save_path` `[String]` `NOT NULL`: Path to directory, under which the PDF file can be be fetched
+
+### 3) Activity-Type
+Denotes categories of activities, e.g. `Wandern`.
+<br>
+Variables:
+* `name` `[String]` `NOT NULL`: Name of the activity type
+
+### 4) Country
+Contains different countries.
+<br>
+Variables:
+* `name` `[String]` `NOT NULL`: Name of the country
+
+### 5) Location
+Models a concrete location, so where the activity is located. Can be a village, city, POI etc.
+<br>
+Variables:
+* `geo_coordinate` `[String]` `NOT NULL`: coordinate of the location on earth
+* `name` `[String]` `NOT NULL`: name of the location
+* `region_id` `[Integer]` `FOREIGN KEY`, `NOT NULL`: relation to the corresponding region
+* `country_id` `[Integer]` `FOREIGN KEY`, `NOT NULL`: relation to the country the location is
+
+### 6) Location-Activity
+As location and activity are connected by an `n:n`-relationship, this serves as mapping table between both.
+<br>
+Variables:
+* `activity_id` `[Integer]` `FOREIGN KEY`, `NOT NULL`: relation to the activity table
+* `location_id` `[Integer]` `FOREIGN KEY`, `NOT NULL`: relation to the location table
+
+### 7) Region
+Represents a region, e.g. `Schwarzwald`
+<br>
+Variables:
+* `name` `[String]` `NOT NULL`: region's name
+* `country_id` `[Integer]` `FOREIGN KEY`, `NOT NULL`: relation to the country table
