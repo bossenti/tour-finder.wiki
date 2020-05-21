@@ -53,7 +53,8 @@ Variables:
 Models a concrete location, so where the activity is located. Can be a village, city, POI etc.
 <br>
 Variables:
-* `geo_coordinate` `[String]` `NOT NULL`: coordinate of the location on earth
+* `lat` `[Decimal]` `NOT NULL`: latitude of location
+* `long` `[Decimal]` `NOT NULL`: longitude of location
 * `name` `[String]` `NOT NULL`: name of the location
 * `region_id` `[Integer]` `FOREIGN KEY`, `NOT NULL`: relation to the corresponding region
 * `country_id` `[Integer]` `FOREIGN KEY`, `NOT NULL`: relation to the country the location is
